@@ -37,7 +37,7 @@ android {
             isDebuggable = false
 
             optimization {
-                enable = false
+                enable = true
             }
         }
     }
